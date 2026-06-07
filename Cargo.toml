@@ -1,0 +1,17 @@
+[package]
+name = "sysfs-wrapper"
+version = "0.2.0"
+authors = ["kumudiaorong <kmdr.error@gmail.com>"]
+edition = "2024"
+description = "Typed Rust wrappers for Linux sysfs class entries (/sys/class/ and /sys/bus/)"
+license = "MIT"
+repository = "https://github.com/km0e/sysfs-wrapper"
+readme = "README.md"
+rust-version = "1.85"
+
+
+[dependencies]
+itoa = "1"
+
+[dev-dependencies]
+tempfile = "3"

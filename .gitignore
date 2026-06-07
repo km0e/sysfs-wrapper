@@ -1,0 +1,9 @@
+/target
+**/*.rs.bk
+Cargo.lock
+.claude/
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
